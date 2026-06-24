@@ -1,0 +1,10 @@
+
+=== Wed Jun 17 23:04:45 2026
+
+Packages were changed.
+Update Mode: updateDependencies
+
+The following packages were added:
+  com.unity.modules.physicscore2d@1.0.0
+The following packages were removed:
+  com.unity.modules.vr@1.0.0
